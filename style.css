@@ -1,0 +1,151 @@
+/* Jue's Lab. One typeface, one link color, no boxes. Sizes and colors that matter are in :root. */
+@font-face{font-family:"Libre Franklin";src:url(assets/fonts/librefranklin.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Franklin";src:url(assets/fonts/librefranklin-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+:root{
+  --ink:#16181a;      /* text */
+  --soft:#5a6066;     /* captions, credits */
+  --link:#1a5fb4;     /* links, and nothing else */
+  --pale:#f3f4f4;     /* the one gray band */
+  --gap:clamp(20px,2.4vw,36px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:auto;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.56 "Libre Franklin",Arial,Helvetica,sans-serif;font-feature-settings:"kern","liga"}
+img,video{display:block;max-width:100%;height:auto}
+a{color:var(--link);text-underline-offset:.17em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:2px}
+h2,h3,p,ul,dl,dd,figure{margin:0}
+h2{font-size:clamp(27px,2.5vw,34px);line-height:1.15;font-weight:640;letter-spacing:-.014em}
+h3{font-size:21px;line-height:1.28;font-weight:640;letter-spacing:-.006em}
+cite{font-style:italic}
+.wrap{max-width:calc(1320px + 2*max(20px,4.4vw));margin-inline:auto;padding-inline:max(20px,4.4vw)}
+section.wrap{padding-top:clamp(72px,8.6vw,128px)}
+.sub{margin-top:12px;max-width:44em;color:var(--soft)}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 16px;z-index:2}.skip:focus{left:12px}
+
+/* header */
+.top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:14px 40px;padding-block:24px 20px}
+.brand{margin:0;font-size:25px;line-height:1.1;font-weight:760;letter-spacing:-.02em}
+.brand a{color:inherit;text-decoration:none}
+.brand span{display:block;margin-top:5px;font-size:14.5px;line-height:1.35;font-weight:400;letter-spacing:0;color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px;font-size:16.5px}
+nav a{color:var(--ink);text-decoration:none;padding-block:4px}
+nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--ink)}
+
+/* opening picture */
+.opening video{width:100%;aspect-ratio:1280/650;max-height:max(33vw,calc(100svh - 340px));min-height:300px;object-fit:cover;object-position:62% 6%;filter:brightness(.9) contrast(1.08) saturate(1.1);background:#4d5148 url(assets/video/river.jpg) 62% 6%/cover no-repeat} /* the still shows through if the film cannot play */
+.opening figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:12px 32px;padding-top:12px;font-size:14.5px;line-height:1.45;color:var(--soft)}
+button{font:inherit;color:var(--ink);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:.17em;white-space:nowrap}
+
+.intro{padding-top:clamp(30px,2.9vw,44px)!important}
+.lead{font-size:clamp(29px,3.35vw,46px);line-height:1.13;font-weight:560;letter-spacing:-.021em;text-wrap:balance}
+.intro>div{display:grid;grid-template-columns:1fr 1fr;gap:1em var(--gap);margin-top:28px}
+.intro>div p{max-width:36em}
+
+/* research */
+figure figcaption{margin-top:9px;font-size:14.5px;line-height:1.42;color:var(--soft)}
+.credit{font-size:15px;line-height:1.46;color:var(--soft)}
+.feature{display:grid;grid-template-columns:repeat(3,1fr);gap:28px var(--gap);align-items:center;margin-top:clamp(36px,4.4vw,64px)}
+.feature h3{font-size:clamp(23px,2vw,27px)}
+.words p{margin-top:.85em}
+.feature>*,.modes figure{min-width:0}
+.modes{grid-column:span 2;display:flex;align-items:flex-start;gap:var(--gap)}
+.modes figure:first-child{flex:506}.modes figure:last-child{flex:641}
+.modes figcaption{text-align:center}
+.clips{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,2.8vw,40px) var(--gap);margin-top:clamp(12px,1.6vw,24px)}
+.clips .b{grid-column:1/-1;order:-1}
+.clips .a video,.clips .c video{aspect-ratio:1280/546;object-fit:cover} /* cuts off the labels burned into the walking film */
+.clips .c video{object-position:62% 50%}
+.clip{position:relative}
+.clip video,.project img{width:100%;border-radius:6px}
+.projects.two .clip video{filter:saturate(.4) brightness(.94)} /* calms the mint bench */
+.clip video{cursor:pointer}
+.clip figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.clip button{font-size:14.5px}
+#filmtoggle,.clip button{padding:8px 4px;margin:-8px -4px} /* easier to hit with a finger */
+.project figcaption{margin-top:8px}
+.projects{display:grid;gap:clamp(44px,5vw,72px) var(--gap);margin-top:clamp(56px,6.4vw,96px)}
+.projects.two{grid-template-columns:1fr 1fr}
+.projects.three{grid-template-columns:repeat(3,1fr)}
+.project video,.project img{aspect-ratio:3/2;object-fit:cover}
+/* Titles in a row line up even when one caption is longer than the next. */
+@supports (grid-template-rows:subgrid){
+  @media(min-width:761px){
+    .projects{row-gap:0;margin-bottom:calc(-1*clamp(44px,5vw,72px))}
+    .project{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0;margin-bottom:clamp(44px,5vw,72px)}
+  }
+}
+.project h3{margin-top:17px}
+.project p{margin-top:7px;max-width:36em;font-size:16.5px;line-height:1.52}
+.project .credit{margin-top:9px;font-size:15px}
+
+/* directions */
+/* heading + seven = eight cells: always a full 4 x 2 or 2 x 4 */
+#directions{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(36px,3.6vw,54px) var(--gap)}
+#directions .sub{font-size:16px;line-height:1.45}
+.ways{display:contents;list-style:none;line-height:1.36}
+.ways img{width:112px;height:112px;margin:0 0 14px -8px} /* -8px: the drawing, not its margin, meets the label's left edge */
+
+/* people, join, news */
+.person{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--gap);margin-top:28px;align-items:start}
+.person>div{grid-column:span 3;max-width:38em}
+.person img{border-radius:6px}
+.person h3{margin-top:-5px;font-size:27px;letter-spacing:-.014em}
+.role{color:var(--soft)}
+.person p+p{margin-top:.85em}
+.links a{margin-right:20px;white-space:nowrap}
+.band{margin-top:clamp(76px,8.6vw,128px);background:var(--pale);padding-block:clamp(52px,6vw,88px) clamp(44px,5vw,72px)}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:20px var(--gap);align-items:baseline}
+.cols>div{grid-column:span 3}
+.big{font-size:clamp(20px,1.75vw,24px);line-height:1.36;max-width:30em;letter-spacing:-.006em}
+dl{display:grid;grid-template-columns:9.5em minmax(0,34em);gap:14px 20px;margin:28px 0}
+dt{font-weight:640}
+.cols p:last-child{max-width:43.5em}
+.news{list-style:none;margin-top:22px;padding:0}
+.news li{display:grid;grid-template-columns:5.6em 1fr;gap:4px 14px;padding-block:9px}
+time{color:var(--soft)}
+
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(56px,7vw,110px) var(--gap);padding-top:clamp(72px,8.6vw,128px)}
+.pair>section{min-width:0}
+.papers.short{margin-top:22px}.papers.short li{padding-block:9px}
+.papers.short+p{margin-top:12px}
+
+/* publications page */
+.paperlist h1{margin:0;font-size:clamp(30px,3.2vw,42px);line-height:1.12;font-weight:640;letter-spacing:-.02em}
+.year{margin-top:44px;font-size:21px;font-weight:640}
+.papers{list-style:none;margin:6px 0 0;padding:0;max-width:54em}
+.papers li{padding-block:12px}
+@media(min-width:861px){
+  .paperlist{display:grid;grid-template-columns:repeat(4,1fr);gap:0 var(--gap);align-items:baseline}
+  .paperlist>*{grid-column:1/-1}
+  .paperlist .year{grid-column:1;margin-top:34px}
+  .paperlist .papers{grid-column:2/-1;margin-top:34px}
+  .paperlist .papers li{padding-block:0 18px}
+}
+.papers b{font-weight:640}
+.papers a{overflow-wrap:anywhere}
+
+/* the gray runs to the end of the page: Join, then Contact */
+.more{margin-top:0;padding-top:0}
+footer address{grid-column:span 2}
+address{font-style:normal}
+.small{grid-column:2/-1;color:var(--soft);font-size:14.5px;margin-top:8px}
+
+@media(max-width:860px){
+  .intro>div,.feature,.cols,.pair{grid-template-columns:1fr}
+  .modes,.cols>div,footer address,footer .small{grid-column:auto}
+  .projects.three,#directions{grid-template-columns:1fr 1fr}
+  .person{grid-template-columns:1fr 2fr}.person>div{grid-column:auto}
+}
+@media(max-width:620px){
+  body{font-size:16.5px}
+  .projects.two,.projects.three,.clips{grid-template-columns:1fr}
+  .opening video{aspect-ratio:1;max-height:none;object-position:79% 50%;background-position:79% 50%}
+  .opening figcaption{flex-direction:column;align-items:flex-start}
+  .person{grid-template-columns:1fr}.person picture{max-width:260px}
+  dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:14px}
+  .news li{grid-template-columns:1fr;gap:0}
+  nav{display:grid;grid-template-columns:repeat(3,auto);gap:2px 26px}
+}
+@media print{nav,button,.opening,.clips{display:none}.project,.person,.papers li,.news li,.ways li,footer{break-inside:avoid}h2,h3{break-after:avoid}}
