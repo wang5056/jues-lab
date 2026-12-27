@@ -8,8 +8,8 @@
   // The opening film: plays by itself, rests when it is out of view, stops when asked.
   var film = document.getElementById('film'), toggle = document.getElementById('filmtoggle'), wanted = !calm;
   if (film && toggle) {
-    var label = function () { toggle.textContent = film.paused ? 'Play film' : 'Pause film'; };
-    if (calm) { film.removeAttribute('autoplay'); film.pause(); }
+    var label = function () { toggle.className = film.paused ? 'paused' : ''; toggle.setAttribute('aria-label', film.paused ? 'Play the film' : 'Pause the film'); };
+    if (calm) { film.removeAttribute('autoplay'); film.pause(); } // the first frame shows all three robots
     toggle.hidden = false;
     toggle.addEventListener('click', function () { wanted = film.paused; if (wanted) start(film); else film.pause(); });
     film.addEventListener('play', label); film.addEventListener('pause', label); label();

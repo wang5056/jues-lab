@@ -18,12 +18,12 @@ The site as it was before 27 December 2026 is kept in the branch `old-site-2026-
 - **A paper.** In `publications.html`, copy one `<li>` under its year. Put your name in `<b>`. Link the DOI.
 - **A person.** In `index.html`, find `<div class="person">`. Copy the whole block for each new member. Portraits are 4:5, about 780 x 970 px.
 - **A project.** Copy one `<article class="project">` block. Pictures are 3:2, at least 1000 px wide.
-- **The opening film.** Replace `assets/video/river.mp4` (wide), `river-phone.mp4` (square, for phones) and `river.jpg` (its first frame), and edit the caption below it. 1280 px wide or more, no sound, under 4 MB.
-- **The lab's name.** It appears in the header, the page titles, the footer and the "Join" text. Search all files for `s Lab`.
+- **The opening film.** Replace `assets/video/robot.mp4` (wide) and `robot-phone.mp4` (square, for phones), and their first frames, `robot.jpg` and `robot-phone.jpg`. The first frame is what visitors see before the film starts, and all they see if they have switched motion off. 1920 px wide, no sound, under 4 MB.
+- **The name and the logo.** The logo is two files in `assets/logo/`: `spider.svg` (the mark) and `spider-lab.svg` (the lettering). The browser tab uses `assets/icons/favicon.svg`. The name as text is in the page titles, the footer and the "Join" text: search all files for `SPiDER`.
 
 ## Where the pictures come from
 
-- River film: Bilige Yang, Jue Wang and colleagues in the Kramer-Bottiglio group. Tank and walking films: postdoctoral work with the same group, Yale and Princeton. The credits must stay.
+- Tank and walking films: postdoctoral work with the Kramer-Bottiglio group, Yale and Princeton. The credits must stay.
 - Striped sheet (PARMS): Movie S6 of the paper in Science Advances (2023).
 - The cube: drawn from the point cloud published with the SMNet paper (Advanced Intelligent Systems, 2025), https://github.com/wang5056/SMNet . A cube of clay, molded by hand and 3D-scanned; red is pushed out, blue is pushed in.
 - Cells: figure 6b of the paper in IEEE Transactions on Biomedical Engineering (2024). Origami actuator: from the paper in IEEE Transactions on Robotics (2023).

@@ -1,4 +1,4 @@
-/* Jue's Lab. One typeface, one link color, no boxes. Sizes and colors that matter are in :root. */
+/* SPiDER Lab. One typeface, one link color, no boxes. Sizes and colors that matter are in :root. */
 @font-face{font-family:"Libre Franklin";src:url(assets/fonts/librefranklin.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 @font-face{font-family:"Libre Franklin";src:url(assets/fonts/librefranklin-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
 :root{
@@ -25,22 +25,32 @@ section.wrap{padding-top:clamp(72px,8.6vw,128px)}
 .skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 16px;z-index:2}.skip:focus{left:12px}
 
 /* header */
-.top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:14px 40px;padding-block:24px 20px}
-.brand{margin:0;font-size:25px;line-height:1.1;font-weight:760;letter-spacing:-.02em}
-.brand a{color:inherit;text-decoration:none}
-.brand span{display:block;margin-top:5px;font-size:14.5px;line-height:1.35;font-weight:400;letter-spacing:0;color:var(--soft)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 40px;padding-block:24px 20px}
+.brand{position:relative;margin:0;min-height:76px;padding-left:86px;font-size:14.5px;line-height:1.36;font-weight:400}
+.brand a{display:block;color:inherit;text-decoration:none}
+.brand .mark{position:absolute;left:0;top:0;width:71px;height:76px}
+.brand .word{width:184px;height:33px;margin:0 0 5px -1px}
+.brand span{display:block;color:var(--soft)}
+.brand b{font-weight:780;color:var(--ink)} /* S P i D E R */
 nav{display:flex;flex-wrap:wrap;gap:4px 26px;font-size:16.5px}
 nav a{color:var(--ink);text-decoration:none;padding-block:4px}
 nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--ink)}
 
 /* opening picture */
-.opening video{width:100%;aspect-ratio:1280/650;max-height:max(33vw,calc(100svh - 340px));min-height:300px;object-fit:cover;object-position:62% 6%;filter:brightness(.9) contrast(1.08) saturate(1.1);background:#4d5148 url(assets/video/river.jpg) 62% 6%/cover no-repeat} /* the still shows through if the film cannot play */
-.opening figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:12px 32px;padding-top:12px;font-size:14.5px;line-height:1.45;color:var(--soft)}
+.opening{position:relative}
+.opening video{width:100%;aspect-ratio:1920/976;max-height:max(38vw,calc(100svh - 286px));min-height:300px;object-fit:cover;object-position:50% 35%;background:#7fa29c url(assets/video/robot.jpg) 50% 35%/cover no-repeat} /* the still shows through if the film cannot play */
+/* its pause button: two bars, or a triangle, on a dark disc that shows on any picture */
+#filmtoggle{position:absolute;right:max(12px,calc(4.4vw - 8px));bottom:12px;width:44px;height:44px;color:#fff}
+#filmtoggle::after{content:"";position:absolute;inset:4px;border-radius:50%;background:rgba(18,30,30,.42);z-index:-1}
+#filmtoggle{isolation:isolate}
+#filmtoggle:hover::after{background:rgba(18,30,30,.66)}
+#filmtoggle::before{content:"";position:absolute;inset:16px 17px;border:solid currentColor;border-width:0 3.5px}
+#filmtoggle.paused::before{inset:15px 14px 15px 18px;border:0;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
 button{font:inherit;color:var(--ink);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:.17em;white-space:nowrap}
 
 .intro{padding-top:clamp(30px,2.9vw,44px)!important}
 .lead{font-size:clamp(29px,3.35vw,46px);line-height:1.13;font-weight:560;letter-spacing:-.021em;text-wrap:balance}
-.intro>div{display:grid;grid-template-columns:1fr 1fr;gap:1em var(--gap);margin-top:28px}
+.intro>div{display:grid;grid-template-columns:repeat(3,1fr);gap:1em var(--gap);margin-top:28px}
 .intro>div p{max-width:36em}
 
 /* research */
@@ -63,7 +73,7 @@ figure figcaption{margin-top:9px;font-size:14.5px;line-height:1.42;color:var(--s
 .clip video{cursor:pointer}
 .clip figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
 .clip button{font-size:14.5px}
-#filmtoggle,.clip button{padding:8px 4px;margin:-8px -4px} /* easier to hit with a finger */
+.clip button{padding:8px 4px;margin:-8px -4px} /* easier to hit with a finger */
 .project figcaption{margin-top:8px}
 .projects{display:grid;gap:clamp(44px,5vw,72px) var(--gap);margin-top:clamp(56px,6.4vw,96px)}
 .projects.two{grid-template-columns:1fr 1fr}
@@ -140,8 +150,7 @@ address{font-style:normal}
 @media(max-width:620px){
   body{font-size:16.5px}
   .projects.two,.projects.three,.clips{grid-template-columns:1fr}
-  .opening video{aspect-ratio:1;max-height:none;object-position:79% 50%;background-position:79% 50%}
-  .opening figcaption{flex-direction:column;align-items:flex-start}
+  .opening video{background-image:url(assets/video/robot-phone.jpg);aspect-ratio:1;max-height:none}
   .person{grid-template-columns:1fr}.person picture{max-width:260px}
   dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:14px}
   .news li{grid-template-columns:1fr;gap:0}
