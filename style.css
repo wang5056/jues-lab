@@ -80,10 +80,9 @@ figure figcaption{margin-top:9px;font-size:14.5px;line-height:1.42;color:var(--s
 .project p{margin-top:7px;max-width:36em;font-size:16.5px;line-height:1.52}
 .project .credit{margin-top:9px;font-size:15px}
 
-/* directions */
-/* heading + seven = eight cells: always a full 4 x 2 or 2 x 4 */
-#directions{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(36px,3.6vw,54px) var(--gap)}
-#directions .sub{font-size:16px;line-height:1.45}
+/* the research areas: heading (two cells) + six = always a full grid */
+#research{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(36px,3.6vw,54px) var(--gap)}
+#research>div{grid-column:span 2}
 .ways{display:contents;list-style:none;line-height:1.36}
 .ways img{width:112px;height:112px;margin:0 0 14px -8px} /* -8px: the drawing, not its margin, meets the label's left edge */
 
@@ -135,7 +134,7 @@ address{font-style:normal}
 @media(max-width:860px){
   .intro>div,.feature,.cols,.pair{grid-template-columns:1fr}
   .modes,.cols>div,footer address,footer .small{grid-column:auto}
-  .projects.three,#directions{grid-template-columns:1fr 1fr}
+  .projects.three,#research{grid-template-columns:1fr 1fr}
   .person{grid-template-columns:1fr 2fr}.person>div{grid-column:auto}
 }
 @media(max-width:620px){
