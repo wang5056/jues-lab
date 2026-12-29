@@ -155,3 +155,4 @@ address{font-style:normal}
   nav{display:grid;grid-template-columns:repeat(3,auto);gap:2px 26px}
 }
 @media print{nav,button,.opening,.tiles .clip{display:none}.project,.person,.papers li,.news li,.ways li,footer{break-inside:avoid}h2,h3{break-after:avoid}}
+.nb{white-space:nowrap} /* keeps a hyphenated word on one line */
