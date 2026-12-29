@@ -25,7 +25,7 @@ The site as it was before 27 December 2026 is kept in the branch `old-site-2026-
 
 - `land`, `swim`, `legs`, `flippers`, `suit`: postdoctoral work with the Kramer-Bottiglio group, Yale and Princeton. The credits must stay. In `suit` the wearer's face is blurred on purpose; do the same in any new clip of a person.
 - `surfaces`: drawn for this site from the formula in the *Nature Reviews Materials* paper (its figure 5).
-- `array`: from figure 1 of the *Cyborg and Bionic Systems* paper, CC BY 4.0, cropped. `nozzle`: from the figures of the *npj Advanced Manufacturing* paper.
+- `array`: from figure 1 of the *Cyborg and Bionic Systems* paper, CC BY 4.0, cropped. `nozzle`: from Movie S3 of the *npj Advanced Manufacturing* paper, cropped.
 - `landscape`, `pivot`: from the films of the papers in IEEE Robotics and Automation Letters (2022) and Mechanism and Machine Theory (2020).
 - Striped sheet (PARMS): Movie S6 of the paper in Science Advances (2023).
 - The cube: drawn from the point cloud published with the SMNet paper (Advanced Intelligent Systems, 2025), https://github.com/wang5056/SMNet . A cube of clay, molded by hand and 3D-scanned; red is pushed out, blue is pushed in.
