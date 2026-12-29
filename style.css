@@ -56,28 +56,25 @@ button{font:inherit;color:var(--ink);background:none;border:0;padding:0;cursor:p
 /* research */
 figure figcaption{margin-top:9px;font-size:14.5px;line-height:1.42;color:var(--soft)}
 .credit{font-size:15px;line-height:1.46;color:var(--soft)}
-.feature{display:grid;grid-template-columns:repeat(3,1fr);gap:28px var(--gap);align-items:center;margin-top:clamp(36px,4.4vw,64px)}
+.feature{display:grid;grid-template-columns:repeat(3,1fr);gap:28px var(--gap);align-items:start;margin-top:clamp(36px,4.4vw,64px)}
 .feature h3{font-size:clamp(23px,2vw,27px)}
 .words p{margin-top:.85em}
-.feature>*,.modes figure{min-width:0}
-.modes{grid-column:span 2;display:flex;align-items:flex-start;gap:var(--gap)}
-.modes figure:first-child{flex:506}.modes figure:last-child{flex:641}
-.modes figcaption{text-align:center}
-.clips{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,2.8vw,40px) var(--gap);margin-top:clamp(12px,1.6vw,24px)}
-.clips .b{grid-column:1/-1;order:-1}
-.clips .a video,.clips .c video{aspect-ratio:1280/546;object-fit:cover} /* cuts off the labels burned into the walking film */
-.clips .c video{object-position:62% 50%}
+.feature>*{min-width:0}
+.tiles{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.2vw,32px) var(--gap)}
+.tiles figure{min-width:0}
+.tiles .cut img{width:100%;aspect-ratio:3/2;object-fit:contain}
+.tiles .cut figcaption{text-align:center}
+.tiles .clip video{aspect-ratio:1024/480;object-fit:cover}
 .clip{position:relative}
 .clip video,.project img{width:100%;border-radius:6px}
-.projects.two .clip video{filter:saturate(.4) brightness(.94)} /* calms the mint bench */
+.clip video[poster*="parms"]{filter:saturate(.4) brightness(.94)} /* calms the mint bench */
 .clip video{cursor:pointer}
 .clip figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
 .clip button{font-size:14.5px}
 .clip button{padding:8px 4px;margin:-8px -4px} /* easier to hit with a finger */
 .project figcaption{margin-top:8px}
-.projects{display:grid;gap:clamp(44px,5vw,72px) var(--gap);margin-top:clamp(56px,6.4vw,96px)}
-.projects.two{grid-template-columns:1fr 1fr}
-.projects.three{grid-template-columns:repeat(3,1fr)}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(44px,5vw,72px) var(--gap);margin-top:clamp(56px,6.4vw,96px)}
+.also{margin-top:clamp(40px,4.4vw,64px);max-width:62em}
 .project video,.project img{aspect-ratio:3/2;object-fit:cover}
 /* Titles in a row line up even when one caption is longer than the next. */
 @supports (grid-template-rows:subgrid){
@@ -143,17 +140,18 @@ address{font-style:normal}
 
 @media(max-width:860px){
   .intro>div,.feature,.cols,.pair{grid-template-columns:1fr}
-  .modes,.cols>div,footer address,footer .small{grid-column:auto}
-  .projects.three,#research{grid-template-columns:1fr 1fr}
+  .tiles,.cols>div,footer address,footer .small{grid-column:auto}
+  .projects,#research{grid-template-columns:1fr 1fr}
   .person{grid-template-columns:1fr 2fr}.person>div{grid-column:auto}
 }
 @media(max-width:620px){
   body{font-size:16.5px}
-  .projects.two,.projects.three,.clips{grid-template-columns:1fr}
+  .projects{grid-template-columns:1fr}
+  .tiles .clip{grid-column:1/-1}
   .opening video{background-image:url(assets/video/robot-phone.jpg);aspect-ratio:1;max-height:none}
   .person{grid-template-columns:1fr}.person picture{max-width:260px}
   dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:14px}
   .news li{grid-template-columns:1fr;gap:0}
   nav{display:grid;grid-template-columns:repeat(3,auto);gap:2px 26px}
 }
-@media print{nav,button,.opening,.clips{display:none}.project,.person,.papers li,.news li,.ways li,footer{break-inside:avoid}h2,h3{break-after:avoid}}
+@media print{nav,button,.opening,.tiles .clip{display:none}.project,.person,.papers li,.news li,.ways li,footer{break-inside:avoid}h2,h3{break-after:avoid}}

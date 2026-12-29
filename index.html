@@ -70,61 +70,81 @@
 
 <section class="wrap" id="projects">
   <h2>Projects so far</h2>
-  <p class="sub">Work Jue did before the lab opened, at Yale, Princeton, Purdue and Shanghai Jiao Tong University.</p>
+  <p class="sub">Work from before the lab opened, at Yale, Princeton, Purdue and Shanghai Jiao Tong University.</p>
 
   <article class="feature">
     <div class="words">
       <h3>A robot that walks and swims</h3>
-      <p>LUART inflates its limbs into stiff legs to walk and deflates them into flat flippers to swim. It follows the group’s earlier amphibious robot (<a href="https://doi.org/10.1038/s41586-022-05188-w">Baines et al., <cite>Nature</cite>, 2022</a>).</p>
+      <p>LUART inflates its limbs into stiff legs to walk and deflates them into flat flippers to swim. It follows the group&#8217;s earlier amphibious robot (<a href="https://doi.org/10.1038/s41586-022-05188-w">Baines et al., <cite>Nature</cite>, 2022</a>).</p>
       <p>Simulators made for rigid robots cannot model soft limbs directly. The team imitated the softness by varying the effective length of rigid legs, trained the walking gaits in that simulation, and ran them on the robot.</p>
-      <p class="credit">Postdoctoral work with <a href="https://www.eng.yale.edu/faboratory/">Rebecca Kramer-Bottiglio’s group</a>, Yale and Princeton. <a href="https://doi.org/10.48550/arXiv.2512.07114">Preprint on arXiv</a></p>
+      <p class="credit">Postdoctoral work with <a href="https://www.eng.yale.edu/faboratory/">Rebecca Kramer-Bottiglio&#8217;s group</a>, Yale and Princeton. <a href="https://doi.org/10.48550/arXiv.2512.07114">Preprint on arXiv</a></p>
     </div>
-    <div class="modes">
-      <figure><picture><source srcset="assets/img/legs.webp" type="image/webp"><img src="assets/img/legs.jpg" width="506" height="489" alt="The robot with its four limbs inflated into upright legs"></picture><figcaption>Limbs inflated, for walking</figcaption></figure>
-      <figure><picture><source srcset="assets/img/flippers.webp" type="image/webp"><img src="assets/img/flippers.jpg" width="641" height="489" alt="The same robot with its limbs deflated into flat flippers"></picture><figcaption>Limbs flat, for swimming</figcaption></figure>
-    </div>
-    <div class="clips">
-      <figure class="clip a"><video muted loop playsinline preload="none" poster="assets/video/walking.jpg" aria-label="The simulated robot and the real one walk side by side" width="1280" height="720"><source src="assets/video/walking.mp4" type="video/mp4"></video><figcaption>The same gaits in simulation, left, and on the robot, right. 2&#215; speed.</figcaption></figure>
-      <figure class="clip b"><video muted loop playsinline preload="none" poster="assets/video/underwater.jpg" aria-label="The robot paddles just under a rippling water surface" width="1280" height="600"><source src="assets/video/underwater.mp4" type="video/mp4"></video><figcaption>Just under the surface of a deep tank, swimming with a hand-designed gait. About 2.7&#215; speed.</figcaption></figure>
-      <figure class="clip c"><video muted loop playsinline preload="none" poster="assets/video/target.jpg" aria-label="The robot swims down to a small orange ball in a pale green tank" width="1118" height="344"><source src="assets/video/target.mp4" type="video/mp4"></video><figcaption>Swimming to a target in Yale’s Tech Tank, also with a hand-designed gait. 5&#215; speed.</figcaption></figure>
+    <div class="tiles">
+      <figure class="cut"><picture><source srcset="assets/img/legs.webp" type="image/webp"><img src="assets/img/legs.jpg" width="506" height="489" alt="The robot with its four limbs inflated into upright legs"></picture><figcaption>Limbs inflated, for walking</figcaption></figure>
+      <figure class="cut"><picture><source srcset="assets/img/flippers.webp" type="image/webp"><img src="assets/img/flippers.jpg" width="641" height="489" alt="The same robot with its limbs deflated into flat flippers"></picture><figcaption>Limbs flat, for swimming</figcaption></figure>
+      <figure class="clip"><video muted loop playsinline preload="none" poster="assets/video/land.jpg" aria-label="The simulated robot and the real one walk, turn and crawl side by side" width="1024" height="480"><source src="assets/video/land.mp4" type="video/mp4"></video><figcaption>In simulation and on the robot. 2&#215; speed.</figcaption></figure>
+      <figure class="clip"><video muted loop playsinline preload="none" poster="assets/video/swim.jpg" aria-label="The robot swims under the surface of a deep tank, past a sunken aircraft, and dives to a small ball" width="1024" height="480"><source src="assets/video/swim.mp4" type="video/mp4"></video><figcaption>In a deep tank, then diving to a target. 3 to 5&#215; speed.</figcaption></figure>
     </div>
   </article>
 
-  <!-- Projects. To add one, copy an <article class="project"> block. Pictures are 3:2. -->
-  <div class="projects two">
+  <!-- Projects: papers on which Jue is first or co-first author. The suit is the one exception; its first author is named. To add one, copy an <article class="project"> block. Pictures are 3:2. -->
+  <div class="projects">
+    <article class="project">
+      <figure><picture><source srcset="assets/img/surfaces.webp" type="image/webp"><img loading="lazy" src="assets/img/surfaces.jpg" width="1200" height="800" alt="Six wavy surfaces, from a single soft bump to a dense field of peaks"></picture><figcaption>The six reference surfaces the paper proposes, redrawn here.</figcaption></figure>
+      <h3>Comparing devices that change shape</h3>
+      <p>A Perspective for the whole field. It separates devices that have a few fixed shapes from those that take any shape on demand, and proposes measures to compare them, from the material to the complete system.</p>
+      <p class="credit">With Alex Chortos, Purdue. <a href="https://doi.org/10.1038/s41578-024-00714-w"><cite>Nature Reviews Materials</cite>, 2024</a></p>
+    </article>
     <article class="project">
       <figure class="clip"><video muted loop playsinline preload="none" poster="assets/video/parms.jpg" width="960" height="640" aria-label="A black sheet with white stripes, on a white stand, bends from one shape into another"><source src="assets/video/parms.mp4" type="video/mp4"></video><figcaption>The sheet going from one target surface to the next. 8&#215; speed.</figcaption></figure>
       <h3>Surfaces that take a requested shape</h3>
       <p>PARMS is a thin sheet of ionic actuators. A network trained on simulations works out the voltages for a given surface, and wiring the actuators in rows and columns cuts the control lines of an N &#215; N sheet from N&#178; to 2N.</p>
-      <p class="credit">PhD work with Michael Sotzing, Mina Lee and Alex Chortos, Purdue. <a href="https://doi.org/10.1126/sciadv.adg8019"><cite>Science Advances</cite>, 2023</a></p>
+      <p class="credit">With Michael Sotzing, Mina Lee and Alex Chortos, Purdue. <a href="https://doi.org/10.1126/sciadv.adg8019"><cite>Science Advances</cite>, 2023</a></p>
+    </article>
+    <article class="project">
+      <figure class="clip"><video muted loop playsinline preload="none" poster="assets/video/suit.jpg" width="960" height="640" aria-label="A person in a black suit moves their arms; beside them a white figure makes the same movements"><source src="assets/video/suit.mp4" type="video/mp4"></video><figcaption>The wearer, left, and the movement the suit measures, right. 2&#215; speed.</figcaption></figure>
+      <h3>A suit that follows movement</h3>
+      <p>A fabric suit that captures how its wearer moves. It needs no calibration for each person and works across users and body sizes.</p>
+      <p class="credit">Led by Rawan Omar, with Jue, Teresa Nguyen and colleagues in the Kramer-Bottiglio group, Yale and Princeton.</p>
+    </article>
+    <article class="project">
+      <figure class="clip"><video muted loop playsinline preload="none" poster="assets/video/landscape.jpg" width="960" height="640" aria-label="Two gray landscapes at the left, and at the right two flat colored sheets that rise into the same shapes"><source src="assets/video/landscape.mp4" type="video/mp4"></video><figcaption>Left, landscapes taken from maps. Right, the sheet in simulation.</figcaption></figure>
+      <h3>A sheet that copies a landscape</h3>
+      <p>A continuous sheet with 81 ionic actuators, each controlled on its own, in simulation. Trained models find the input for a wanted surface, and predict the shape 15,000 times faster than the simulation they learned from.</p>
+      <p class="credit">With Jiaqi Suo and Alex Chortos, Purdue. <a href="https://doi.org/10.1109/lra.2021.3129542"><cite>IEEE Robotics and Automation Letters</cite>, 2022</a></p>
     </article>
     <article class="project">
       <figure><picture><source srcset="assets/img/smnet.webp" type="image/webp"><img loading="lazy" src="assets/img/smnet.jpg" width="1500" height="1000" alt="A cube with dents and bumps, drawn as thousands of short strokes: blue where the surface is pushed in, red where it stands out"></picture><figcaption>Drawn from one of the scans, a cube of clay molded by hand.</figcaption></figure>
       <h3>From a scan to a shape</h3>
       <p>SMNet reads a scanned object as a point cloud and returns the inputs a morphing device needs to copy it. It was tested in simulation on three kinds of actuator.</p>
-      <p class="credit">PhD work with Dhirodaatto Sarkar, Jiaqi Suo and Alex Chortos, Purdue. <a href="https://doi.org/10.1002/aisy.202400550"><cite>Advanced Intelligent Systems</cite>, 2025</a></p>
+      <p class="credit">With Dhirodaatto Sarkar, Jiaqi Suo and Alex Chortos, Purdue. <a href="https://doi.org/10.1002/aisy.202400550"><cite>Advanced Intelligent Systems</cite>, 2025</a></p>
     </article>
-  </div>
-  <div class="projects three">
+    <article class="project">
+      <figure><picture><source srcset="assets/img/nozzle.webp" type="image/webp"><img loading="lazy" src="assets/img/nozzle.jpg" width="900" height="600" alt="A long thin blue nozzle reaches through a small hole and draws a circle on the glass below"></picture><figcaption>Printing a circle through a small opening.</figcaption></figure>
+      <h3>Long, fine nozzles for 3D printing</h3>
+      <p>A printed plastic nozzle is heated and pulled until its tip is long and about five times finer, with the separate channels inside kept in place. Moved by a robot arm, it can print through a small opening.</p>
+      <p class="credit">Co-first author, with Zeyu Ma, Renkun Wang and colleagues, Purdue. <a href="https://doi.org/10.1038/s44334-026-00092-x"><cite>npj Advanced Manufacturing</cite>, 2026</a></p>
+    </article>
+    <article class="project">
+      <figure><picture><source srcset="assets/img/array.webp" type="image/webp"><img loading="lazy" src="assets/img/array.jpg" width="1200" height="800" alt="Drawing of a square grid of small gray electrodes above a transparent membrane"></picture><figcaption>Electrodes on both sides of a thin elastomer sheet.</figcaption></figure>
+      <h3>Strain patterns for living cells</h3>
+      <p>The design of a bioreactor with 9 &#215; 9 soft actuators, each controlled on its own. A network turns a picture of the wanted strain, for example the outline of a tumor, into the voltages that produce it.</p>
+      <p class="credit">With Dhirodaatto Sarkar, Atulya Mohan, Mina Lee, Zeyu Ma and Alex Chortos, Purdue. <a href="https://doi.org/10.34133/cbsystems.0155"><cite>Cyborg and Bionic Systems</cite>, 2024</a></p>
+    </article>
     <article class="project">
       <figure><picture><source srcset="assets/img/fibroblasts.webp" type="image/webp"><img loading="lazy" src="assets/img/fibroblasts.jpg" width="688" height="459" alt="Gray microscope picture of a few spread cells, the largest with three long points"></picture><figcaption>Fibroblasts on the membrane, stretched 10 percent both ways.</figcaption></figure>
       <h3>Stretching living cells</h3>
       <p>A pneumatic device that stretches living cells by up to 15 percent, with the strain set separately in two directions. It sits on a microscope, so the cells can be photographed during the experiment.</p>
-      <p class="credit">PhD work with Deva Chan and Alex Chortos, Purdue. <a href="https://doi.org/10.1109/tbme.2023.3319013"><cite>IEEE Transactions on Biomedical Engineering</cite>, 2024</a></p>
+      <p class="credit">With Deva Chan, Alex Chortos and colleagues, Purdue. <a href="https://doi.org/10.1109/tbme.2023.3319013"><cite>IEEE Transactions on Biomedical Engineering</cite>, 2024</a></p>
     </article>
     <article class="project">
-      <figure><picture><source srcset="assets/img/origami.webp" type="image/webp"><img loading="lazy" src="assets/img/origami.jpg" width="651" height="434" alt="A black pleated arm bends over a box and holds it with a suction cup"></picture><figcaption>Three actuators joined into an arm, picking up a box.</figcaption></figure>
-      <h3>An actuator with a skeleton</h3>
-      <p>An origami chamber filled with air, with a tendon-driven mechanism inside. The air pushes out and the tendons pull in: the tendons set where it moves, the air pressure how stiff it is.</p>
-      <p class="credit">First author Zhuang Zhang, with Genliang Chen, Jue and colleagues, Shanghai Jiao Tong University. <a href="https://doi.org/10.1109/tro.2023.3311630"><cite>IEEE Transactions on Robotics</cite>, 2023</a></p>
-    </article>
-    <article class="project">
-      <figure class="clip"><video muted loop playsinline preload="none" poster="assets/video/printing.jpg" width="480" height="320" aria-label="A printer nozzle lays down a small white slab, layer by layer"><source src="assets/video/printing.mp4" type="video/mp4"></video><figcaption>Printing the actuator, one of the parts. 25&#215; speed.</figcaption></figure>
-      <h3>Printed touch sensors</h3>
-      <p>An artificial version of one of the skin’s own touch receptors, the slowly adapting type II afferent, which senses stretch. Made by hybrid 3D printing.</p>
-      <p class="credit">First author Mina Lee, with Michael Sotzing, Jue and Alex Chortos, Purdue. <a href="https://doi.org/10.1038/s41467-025-63470-7"><cite>Nature Communications</cite>, 2025</a></p>
+      <figure class="clip"><video muted loop playsinline preload="none" poster="assets/video/pivot.jpg" width="960" height="640" aria-label="Two jointed arms tilt a thin rod, which always turns about the same point"><source src="assets/video/pivot.mp4" type="video/mp4"></video><figcaption>The prototype moving its tool about a fixed point.</figcaption></figure>
+      <h3>A tool that turns about a fixed point</h3>
+      <p>Two identical limbs carry the instrument for keyhole surgery. Whatever they do, it pivots about the point where it would enter the body, although nothing holds it there.</p>
+      <p class="credit">With Genliang Chen, Hao Wang and colleagues, Shanghai Jiao Tong University. <a href="https://doi.org/10.1016/j.mechmachtheory.2020.103807"><cite>Mechanism and Machine Theory</cite>, 2020</a></p>
     </article>
   </div>
+  <p class="credit also">Also: a review of <a href="https://doi.org/10.1002/aisy.202100165">control strategies for soft robots</a>, <cite>Advanced Intelligent Systems</cite>, 2022; <a href="https://doi.org/10.1115/1.4051357">power and commands for several actuators in one wireless signal</a>, <cite>Journal of Mechanisms and Robotics</cite>, 2022; and, as co-first author with Dhirodaatto Sarkar, a study of <a href="https://doi.org/10.1109/jmmct.2024.3470557">crosstalk in soft heating arrays</a>, <cite>IEEE J-MMCT</cite>, 2024.</p>
 </section>
 
 <section class="wrap" id="people">
