@@ -1,0 +1,7 @@
+luart_mud.mp4 | 47 | media21.mp4 | 84.0 s, 19.3 s | 2x | LUART on mud: soft-limb walking then soft-limb crawling (left half of split screen; bottom caption cropped)
+luart_gravel.mp4 | 47 | media21.mp4 | 84.0 s, 20 s | 2x | LUART on gravel: soft-limb walking then soft-limb crawling (right half of split screen; bottom caption cropped)
+luart_field_lawn.mp4 | 48, 49 | media22.mp4 | 251.85 s, 12.7 s | 4x | Outdoor: gravelly dirt path into waterlogged long grass, limbs deflating
+luart_field_branch.mp4 | 48, 49 | media22.mp4 | 264.85 s, 6.15 s | 4x | Outdoor: crawling under a fallen tree branch
+luart_field_fence.mp4 | 48, 49 | media22.mp4 | 271.3 s, 7.05 s | 4x | Outdoor: crawling on dry grass toward a fence, limbs inflating
+luart_field_road.mp4 | 48, 49 | media22.mp4 | 278.65 s, 7.7 s | 4x | Outdoor: climbing from grass onto pavement and standing up to walk
+npj_printing_S3.mp4 | OneDrive folder | Movie S3-Embedded Printing Using Long-Tip Core-Shell Nozzles via Remote Center-of-Motion Mechanism.mp4 | 0.0 s, 20 s | 2x | Embedded printing of circle and line paths with a long-tip core-shell nozzle on a remote-center-of-motion mechanism
